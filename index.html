@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamil Szychta - Automation & AI Expert</title>
+    <meta name="description" content="Automation & AI specialist with hands-on experience in the RES sector. 20+ production automations, 2k+ hours saved per year.">
+    <meta property="og:title" content="Kamil Szychta - Automation & AI Expert">
+    <meta property="og:description" content="20+ production automations, 2k+ hours saved per year. End-to-end automation and AI solutions for the renewable energy sector.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://szychtak.github.io/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kamil Szychta - Automation & AI Expert">
+    <meta name="twitter:description" content="20+ production automations, 2k+ hours saved per year. End-to-end automation and AI solutions for the renewable energy sector.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --cream: #F7F5F0;
+            --white: #FFFFFF;
+            --navy: #0D1B2A;
+            --navy-light: #2A3B52;
+            --accent: #1D9E75;
+            --accent2: #0F6E56;
+            --accent-light: #E1F5EE;
+            --warm: #D4822A;
+            --text: #1A1B23;
+            --text-muted: #5A6670;
+            --text-light: #8C9BA8;
+            --border: rgba(26, 27, 35, 0.12);
+            --card: rgba(255, 255, 255, 0.7);
+            --card-hover: rgba(255, 255, 255, 0.9);
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--text);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 4rem 2.5rem 3rem;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(29, 158, 117, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-tag {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            color: var(--accent);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-name {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2.8rem, 6vw, 4.5rem);
+            line-height: 1.05;
+            font-weight: 400;
+            margin-bottom: 0.4rem;
+            color: var(--navy);
+        }
+
+        .hero-name em {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero-role {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-summary {
+            max-width: 600px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.75;
+            margin-bottom: 2rem;
+            border-left: 2px solid var(--accent);
+            padding-left: 1rem;
+        }
+
+        .hero-links {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 16px;
+            border: 1px solid var(--accent);
+            border-radius: 3px;
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            color: var(--accent);
+            text-decoration: none;
+            letter-spacing: 0.05em;
+            transition: all 0.2s;
+            cursor: pointer;
+            background: transparent;
+        }
+
+        .btn:hover {
+            background: var(--accent-light);
+            border-color: var(--accent2);
+        }
+
+        .btn-solid {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .btn-solid:hover {
+            background: var(--accent2);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: var(--white);
+        }
+
+        .stat {
+            padding: 1.5rem 2rem;
+            border-right: 1px solid var(--border);
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat-num {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-family: 'DM Mono', monospace;
+            letter-spacing: 0.04em;
+        }
+
+        .section {
+            padding: 3rem 2.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: baseline;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.6rem;
+            font-weight: 400;
+            color: var(--navy);
+        }
+
+        .section-line {
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* Project cards */
+        .proj-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .proj-card {
+            background: var(--white);
+            transition: all 0.15s;
+        }
+
+        .proj-card:hover {
+            background: var(--card-hover);
+        }
+
+        .proj-card.open {
+            background: var(--card-hover);
+            box-shadow: inset 2px 0 0 var(--accent);
+        }
+
+        .proj-header {
+            padding: 1.5rem 1.75rem;
+            cursor: pointer;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .proj-cat {
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 4px;
+        }
+
+        .proj-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--navy);
+        }
+
+        .proj-stack-inline {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .tag {
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            padding: 2px 7px;
+            border: 1px solid var(--accent);
+            border-radius: 2px;
+            color: var(--accent2);
+            letter-spacing: 0.04em;
+            background: var(--accent-light);
+        }
+
+        .proj-header-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 6px;
+        }
+
+        .proj-metric-inline {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1rem;
+            color: var(--accent);
+            white-space: nowrap;
+        }
+
+        .proj-metric-label {
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            color: var(--text-light);
+            white-space: nowrap;
+        }
+
+        .chevron {
+            width: 18px;
+            height: 18px;
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.25s;
+            flex-shrink: 0;
+            background: var(--cream);
+        }
+
+        .chevron svg {
+            width: 10px;
+            height: 10px;
+            fill: none;
+            stroke: var(--text-light);
+            stroke-width: 1.5;
+        }
+
+        .open .chevron {
+            transform: rotate(180deg);
+            background: var(--accent-light);
+        }
+
+        .proj-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+
+        .proj-body.open {
+            max-height: 1000px;
+        }
+
+        .proj-body-inner {
+            padding: 0 1.75rem 1.75rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .proj-img {
+            width: 100%;
+            height: 180px;
+            background: var(--cream);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            margin: 1.25rem 0;
+            overflow: hidden;
+        }
+
+        .proj-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            margin-top: 1.25rem;
+            overflow: hidden;
+        }
+
+        .detail-cell {
+            background: var(--white);
+            padding: 1rem 1.25rem;
+        }
+
+        .detail-cell-title {
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent2);
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .detail-cell-body {
+            font-size: 0.83rem;
+            color: var(--text-muted);
+            line-height: 1.65;
+        }
+
+        .risk-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 10px;
+            background: rgba(212, 130, 42, 0.1);
+            border: 1px solid rgba(212, 130, 42, 0.3);
+            border-radius: 2px;
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            color: var(--warm);
+            letter-spacing: 0.05em;
+            margin-top: 1rem;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-group-title {
+            font-family: 'DM Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-light);
+            margin-bottom: 0.6rem;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .skill-pill {
+            font-size: 11px;
+            padding: 3px 10px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-muted);
+        }
+
+        /* Experience */
+        .exp-item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .exp-item:last-child {
+            border-bottom: none;
+        }
+
+        .exp-role {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 2px;
+            color: var(--navy);
+        }
+
+        .exp-company {
+            font-size: 0.85rem;
+            color: var(--accent);
+        }
+
+        .exp-period {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            color: var(--text-light);
+            white-space: nowrap;
+            padding-top: 2px;
+        }
+
+        .footer {
+            padding: 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border-top: 1px solid var(--border);
+            background: var(--white);
+        }
+
+        .footer-name {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.1rem;
+            color: var(--navy);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            color: var(--text-light);
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 2.5rem 1.5rem 2rem;
+            }
+
+            .section {
+                padding: 2rem 1.5rem;
+            }
+
+            .stat {
+                padding: 1.25rem 1rem;
+            }
+
+            .detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .proj-header {
+                grid-template-columns: 1fr;
+            }
+
+            .proj-header-right {
+                flex-direction: row;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="hero-tag">Portfolio - Automation & AI</div>
+        <h1 class="hero-name">Kamil<br><em>Szychta</em></h1>
+        <div class="hero-role">Automation & AI Expert - Renewable Energy Sector - Warsaw, PL</div>
+        <p class="hero-summary">I build end-to-end automation and AI systems for the renewable energy sector. 20+ production workflows handling 230+ RES installations, saving 2 000+ hours per year. From process identification through AI agent integration to deployment - Python, n8n, Power Automate, Copilot Studio.</p>
+        <div class="hero-links">
+            <a class="btn btn-solid" href="https://linkedin.com/in/kamilszychta/">LinkedIn</a>
+            <a class="btn" href="mailto:kamil.szychta21@gmail.com">kamil.szychta21@gmail.com</a>
+            <a class="btn" href="./cv.pdf" target="_blank">Download CV</a>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-num">20</div>
+            <div class="stat-label">Production automations</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">52</div>
+            <div class="stat-label">Pipeline projects</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">2k+</div>
+            <div class="stat-label">Hours saved / year</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">230+</div>
+            <div class="stat-label">RES installations managed</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">6</div>
+            <div class="stat-label">Departments served</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">
+            <h2 class="section-title">Selected projects</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="proj-list" id="proj-list"></div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">
+            <h2 class="section-title">Skills</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+            <div>
+                <div class="skill-group-title">Automation</div>
+                <div class="skill-list">
+                    <span class="skill-pill">n8n</span>
+                    <span class="skill-pill">Power Automate</span>
+                    <span class="skill-pill">Playwright</span>
+                    <span class="skill-pill">VBA</span>
+                    <span class="skill-pill">Power Query</span>
+                </div>
+            </div>
+            <div>
+                <div class="skill-group-title">AI & LLM</div>
+                <div class="skill-list">
+                    <span class="skill-pill">Claude API</span>
+                    <span class="skill-pill">Copilot Studio</span>
+                    <span class="skill-pill">AI Agents</span>
+                    <span class="skill-pill">Prompt Engineering</span>
+                    <span class="skill-pill">AI Governance</span>
+                </div>
+            </div>
+            <div>
+                <div class="skill-group-title">Development</div>
+                <div class="skill-list">
+                    <span class="skill-pill">Python</span>
+                    <span class="skill-pill">Node.js</span>
+                    <span class="skill-pill">React</span>
+                    <span class="skill-pill">REST API</span>
+                    <span class="skill-pill">Azure</span>
+                </div>
+            </div>
+            <div>
+                <div class="skill-group-title">Domain</div>
+                <div class="skill-list">
+                    <span class="skill-pill">RES / OZE</span>
+                    <span class="skill-pill">Energy markets</span>
+                    <span class="skill-pill">Process analysis</span>
+                    <span class="skill-pill">Microsoft 365</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">
+            <h2 class="section-title">Experience</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">Automation & AI Expert</div>
+                <div class="exp-company">Ergy</div>
+            </div>
+            <div class="exp-period">01.2026 - present</div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">Asset Management Specialist</div>
+                <div class="exp-company">Ergy</div>
+            </div>
+            <div class="exp-period">05.2025 - 12.2025</div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">Intern - Asset Management</div>
+                <div class="exp-company">Ergy</div>
+            </div>
+            <div class="exp-period">10.2024 - 04.2025</div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">Intern - R&D</div>
+                <div class="exp-company">Novaled GmbH, Dresden</div>
+            </div>
+            <div class="exp-period">07.2024 - 09.2024</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">
+            <h2 class="section-title">Education</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">MSc Quantum Physics and Chemistry</div>
+                <div class="exp-company">Faculty of Physics and Chemistry, University of Warsaw</div>
+            </div>
+            <div class="exp-period">2023 - 2025</div>
+        </div>
+        <div class="exp-item">
+            <div>
+                <div class="exp-role">BSc Chemistry (MISMaP Interdisciplinary Studies)</div>
+                <div class="exp-company">MISMaP College, University of Warsaw</div>
+            </div>
+            <div class="exp-period">2020 - 2023</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-name">Kamil Szychta</div>
+        <div class="footer-links">
+            <a href="https://linkedin.com/in/kamilszychta/">LinkedIn</a>
+            <a href="https://github.com/Szychtak">GitHub</a>
+            <a href="mailto:kamil.szychta21@gmail.com">Email</a>
+            <span>Warsaw, PL</span>
+        </div>
+    </div>
+
+    <!-- File upload removed - production version shows only pre-loaded images -->
+
+    <script>
+        const projects = [
+            {
+                cat: "End-to-end automation",
+                title: "WOZE AutoSubmitter",
+                stack: ["Electron", "React", "Playwright", "Node.js"],
+                metric: "~1 000 h/yr",
+                metricLabel: "estimated savings",
+                problem: "RES operators receive redispatching orders from the grid operator (PSE). Each compensation claim had to be manually filled out and submitted through the PPB/WOZE portal - a repetitive, time-critical process with dozens of clicks per claim.",
+                solution: "Built a desktop app (Electron + React) that generates a ready-to-submit input for each claim and drives the entire portal flow automatically via Playwright, including 2FA (SMS) handling. The operator just verifies and confirms.",
+                outcome: "Full end-to-end automation of a previously fully manual process. Eliminates human error and the risk of missing submission deadlines. Estimated savings ~1 000 h/yr.",
+                risk: null,
+                hasImg: false
+            },
+            {
+                cat: "Python desktop app",
+                title: "Redispatch PSE Verifier",
+                stack: ["Python", "CustomTkinter", "PSE API", "TGE API"],
+                metric: "~1 720 h/yr",
+                metricLabel: "estimated savings",
+                problem: "PSE sends detailed compensation calculation reports after each redispatching event. Verifying them required manually gathering energy data and prices, computing the expected values by hand, and compiling a comparison - a slow, error-prone process across hundreds of installations.",
+                solution: "Built a Python desktop app connected to the PSE API that automatically fetches energy data, pulls market prices, replicates the PSE calculation logic, and compares results against the received report. Handles multiple reports in a single run.",
+                outcome: "Auto-generated verification report highlighting every discrepancy that should be disputed. Process that took days of manual work now runs in minutes. Up to 300 installations supported.",
+                risk: null,
+                hasImg: false
+            },
+            {
+                cat: "n8n + Power Automate",
+                title: "Invoice & Settlement Automation",
+                stack: ["n8n", "Power Automate", "SharePoint", "PDF scraping"],
+                metric: "~600 h/yr",
+                metricLabel: "estimated savings",
+                problem: "Every month, the same invoices and settlements arrive for each installation - energy production, energy consumption, commercial balancing. With a portfolio of 200+ installations, invoices were regularly missed in the email flood, and data was transcribed manually with high error risk.",
+                solution: "Built an n8n workflow that automatically captures every settlement email, archives documents to SharePoint, extracts structured data from XLSX/CSV files, and scrapes data from PDF invoices (with planned migration to AI-based extraction). All data lands in a unified tracking system covering production settlements, consumption invoices, and commercial balancing.",
+                outcome: "Zero missed invoices across 230+ installations. Unified settlement tracker gives full visibility and control. Manual transcription errors eliminated. End-to-end traceability from email to reconciled data.",
+                risk: null,
+                hasImg: false,
+                imgData: null
+            },
+            {
+                cat: "AI agent - MS Teams",
+                title: "OZE Expert Advisor",
+                stack: ["Copilot Studio", "Claude Sonnet", "MS Teams", "Knowledge base"],
+                metric: "~130 employees",
+                metricLabel: "24/7 regulatory access",
+                problem: "Junior employees and interns generate a high volume of regulatory questions - about RES law, energy market rules, PSE/URE/OSD procedures. Answering these was consuming significant time from senior specialists and managers who have other priorities.",
+                solution: "Built an AI agent in Copilot Studio, powered by Claude Sonnet, trained on a curated knowledge base covering RES legislation, energy law and key regulatory frameworks (PSE, URE, OSD, ZRSA). Deployed directly in MS Teams for company-wide access. Continuously extended with new skills and updated knowledge.",
+                outcome: "Instant regulatory answers available 24/7 to all ~130 employees. Measurable reduction in ad-hoc questions to senior staff. Also serves as an educational tool - juniors learn by interacting, not just by asking.",
+                risk: null,
+                hasImg: false
+            },
+            {
+                cat: "Python app",
+                title: "Weekly Production Report Generator",
+                stack: ["Python", "PySide6", "SCADA API", "HTML export"],
+                metric: "~155 h/yr",
+                metricLabel: "estimated savings",
+                problem: "Every week, a production performance report had to be sent to the investor. The process meant logging into SCADA, manually downloading raw data, cleaning it, aggregating it, calculating losses, cross-checking against the O&M logbook, and formatting a report - easily 2-3 hours of repetitive work per report.",
+                solution: "Built a Python desktop app (PySide6) that connects directly to the SCADA API, runs cleaning and aggregation scripts resilient to common data issues (daylight saving time shifts, missing readings with meter->analyzer->inverter fallback hierarchy), validates curtailments against the O&M logbook, calculates actual losses, and exports a polished HTML report ready to forward to the investor.",
+                outcome: "Report generation time cut to under 5 minutes. Full data quality handling built-in. Logbook validation catches O&M discrepancies automatically. Report format extensible - comments and custom sections can be added without code changes.",
+                risk: null,
+                hasImg: false
+            },
+            {
+                cat: "n8n + AI agent",
+                title: "Curtailment Management System",
+                stack: ["n8n", "Copilot Studio", "REST API", "PSE data"],
+                metric: null,
+                metricLabel: null,
+                problem: "Most RES installations settle energy on the day-ahead market, where prices are published daily. Every day, someone had to manually analyze prices for each installation, decide whether to curtail, and write individual emails to O&M teams - easily 20+ emails per day, with real financial consequences if any installation was missed.",
+                solution: "Built an n8n workflow that fetches day-ahead prices daily, evaluates curtailment conditions per installation, and automatically generates and sends dispatch instructions to O&M teams. Submitted dispatches are logged and cross-checked against what was actually executed. The system also generates the SOGL forecast correction required by PSE/OSD for grid planning. A Copilot Studio AI agent acts as a failsafe - it can trigger the workflow outside the standard time window when needed.",
+                outcome: "Zero missed curtailment instructions. Eliminates financial losses from negative-price exposure. SOGL correction generated automatically. Full audit trail of dispatches vs. executions.",
+                risk: "critical financial risk eliminated",
+                hasImg: false
+            }
+        ];
+
+        let openIdx = null;
+
+        function renderProjects() {
+            const list = document.getElementById('proj-list');
+            list.innerHTML = projects.map((p, i) => `
+                <div class="proj-card" id="card-${i}">
+                    <div class="proj-header" onclick="toggleCard(${i})">
+                        <div class="proj-header-left">
+                            <div class="proj-cat">${p.cat}</div>
+                            <div class="proj-title-row">
+                                <span class="proj-title">${p.title}</span>
+                            </div>
+                            <div class="proj-stack-inline">
+                                ${p.stack.map(t => `<span class="tag">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="proj-header-right">
+                            ${p.metric ? `<span class="proj-metric-inline">${p.metric}</span><span class="proj-metric-label">${p.metricLabel}</span>` : `<span class="risk-badge" style="margin-top:0;">critical risk eliminated</span>`}
+                            <div class="chevron"><svg viewBox="0 0 10 6"><polyline points="1,1 5,5 9,1"/></svg></div>
+                        </div>
+                    </div>
+                    <div class="proj-body" id="body-${i}">
+                        <div class="proj-body-inner">
+                            ${p.hasImg ? `<div class="proj-img" id="imgbox-${i}" style="cursor:default;">
+                                <img id="img-${i}" alt="${p.title} screenshot" src="${p.imgData}" style="display:block;"/>
+                            </div>` : ''}
+                            <div class="detail-grid">
+                                <div class="detail-cell">
+                                    <div class="detail-cell-title">Problem</div>
+                                    <div class="detail-cell-body">${p.problem}</div>
+                                </div>
+                                <div class="detail-cell">
+                                    <div class="detail-cell-title">Solution</div>
+                                    <div class="detail-cell-body">${p.solution}</div>
+                                </div>
+                                <div class="detail-cell">
+                                    <div class="detail-cell-title">Outcome</div>
+                                    <div class="detail-cell-body">${p.outcome}</div>
+                                </div>
+                            </div>
+                            ${p.risk ? `<div class="risk-badge" style="margin-top:1.25rem;">${p.risk}</div>` : ''}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+        }
+
+        function toggleCard(i) {
+            const card = document.getElementById('card-' + i);
+            const body = document.getElementById('body-' + i);
+            if (openIdx === i) {
+                card.classList.remove('open');
+                body.classList.remove('open');
+                openIdx = null;
+            } else {
+                if (openIdx !== null) {
+                    document.getElementById('card-' + openIdx).classList.remove('open');
+                    document.getElementById('body-' + openIdx).classList.remove('open');
+                }
+                card.classList.add('open');
+                body.classList.add('open');
+                openIdx = i;
+            }
+        }
+
+        // NOTE: For better performance, move base64 images to separate files
+        // and reference them by URL (e.g. "./assets/n8n-workflow.png")
+
+        renderProjects();
+        // Open first project by default
+        toggleCard(0);
+    </script>
+</body>
+
+</html>
